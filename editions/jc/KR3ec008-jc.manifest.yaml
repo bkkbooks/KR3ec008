@@ -1,0 +1,2698 @@
+canonical_identifier: bkk:krp/KR3ec008/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3ec008/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 食療本草
+  identifiers:
+    krp: KR3ec008
+  tags:
+    kr-categories: KR3ec
+    tls-dates: dat04410
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ec008.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 1, filename: KR3ec008_001-jc.yaml, hash: 'sha256:3758ee0ac55636030bcb1ef4ca0394177ef74c36cfe3b20a823994643af349f7'}
+  - {seq: 2, filename: KR3ec008_002-jc.yaml, hash: 'sha256:1c74cbc6b3ec8dcb53f662b7ec8203eb81aae67a2148eb5ba11679ead8eb280a'}
+  - {seq: 3, filename: KR3ec008_003-jc.yaml, hash: 'sha256:fb18864f9a1c9a7b7b3176fe6a6d9bd6cf2ba0aba03336e122ff7a5f64813ed5'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3ec008_001-jc.markers.yaml, hash: 'sha256:68fd28663960e411ad99bbbb561b6b0a8c45243596eaa29ff433468b4d975104'}
+  - {seq: 2, role: markers, filename: assets/KR3ec008_002-jc.markers.yaml, hash: 'sha256:024987debcf028f556bd8e33ade027ba1bca8bd2a43d8264e011ff0d8ba948e1'}
+  - {seq: 3, role: markers, filename: assets/KR3ec008_003-jc.markers.yaml, hash: 'sha256:342a263c5fcfc234bb1cf22977fc7f2322566e9d6daff74ed90b851e3d3d3363'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2.h1s1
+    span:
+    - body
+    - 0
+    - 8550
+  label: 卷上
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d2
+    span:
+    - body
+    - 2
+    - 112
+  label: 鹽
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d3
+    span:
+    - body
+    - 112
+    - 197
+  label: 石燕
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d4
+    span:
+    - body
+    - 197
+    - 341
+  label: 黃精
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d5
+    span:
+    - body
+    - 341
+    - 386
+  label: 甘菊平
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d6
+    span:
+    - body
+    - 386
+    - 430
+  label: 天門冬
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d7
+    span:
+    - body
+    - 430
+    - 466
+  label: 地黃微寒
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d8
+    span:
+    - body
+    - 466
+    - 516
+  label: 薯蕷
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d9
+    span:
+    - body
+    - 516
+    - 594
+  label: 白蒿寒
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d10
+    span:
+    - body
+    - 594
+    - 646
+  label: 決明子平
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d11
+    span:
+    - body
+    - 646
+    - 857
+  label: 生薑溫
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d12
+    span:
+    - body
+    - 857
+    - 1001
+  label: 蒼耳溫
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d13
+    span:
+    - body
+    - 1001
+    - 1015
+  label: 葛根
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d14
+    span:
+    - body
+    - 1015
+    - 1056
+  label: 栝蔞
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d15
+    span:
+    - body
+    - 1056
+    - 1209
+  label: 燕𧄏子通草平
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d16
+    span:
+    - body
+    - 1209
+    - 1239
+  label: 百合平
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d17
+    span:
+    - body
+    - 1239
+    - 1395
+  label: 艾葉
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d18
+    span:
+    - body
+    - 1395
+    - 1498
+  label: 薊菜
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d19
+    span:
+    - body
+    - 1498
+    - 1663
+  label: 惡食
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d20
+    span:
+    - body
+    - 1663
+    - 1713
+  label: 海藻
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d21
+    span:
+    - body
+    - 1713
+    - 1770
+  label: 昆布
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d22
+    span:
+    - body
+    - 1770
+    - 1812
+  label: 紫菜
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d23
+    span:
+    - body
+    - 1812
+    - 1867
+  label: 船底苔
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d24
+    span:
+    - body
+    - 1867
+    - 1950
+  label: 乾薹
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d25
+    span:
+    - body
+    - 1950
+    - 2020
+  label: 蘹香小茴香
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d26
+    span:
+    - body
+    - 2020
+    - 2033
+  label: 薺苨
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d27
+    span:
+    - body
+    - 2033
+    - 2064
+  label: 蒟醬溫
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d28
+    span:
+    - body
+    - 2064
+    - 2162
+  label: 青蒿草蒿寒
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d29
+    span:
+    - body
+    - 2162
+    - 2228
+  label: 菌子寒
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d30
+    span:
+    - body
+    - 2228
+    - 2245
+  label: 牽牛子
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d31
+    span:
+    - body
+    - 2245
+    - 2254
+  label: 羊蹄
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d32
+    span:
+    - body
+    - 2254
+    - 2353
+  label: 菰菜茭首
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d33
+    span:
+    - body
+    - 2353
+    - 2484
+  label: 萹竹
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d34
+    span:
+    - body
+    - 2484
+    - 2522
+  label: 甘蕉
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d35
+    span:
+    - body
+    - 2522
+    - 2553
+  label: 蛇莓
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d36
+    span:
+    - body
+    - 2553
+    - 2584
+  label: 苦芺微寒
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d37
+    span:
+    - body
+    - 2584
+    - 2612
+  label: 槐實
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d38
+    span:
+    - body
+    - 2612
+    - 2711
+  label: 枸杞寒
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d39
+    span:
+    - body
+    - 2711
+    - 2886
+  label: 榆莢平
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d40
+    span:
+    - body
+    - 2886
+    - 2902
+  label: 酸棗平
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d41
+    span:
+    - body
+    - 2902
+    - 2935
+  label: 木耳寒
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d42
+    span:
+    - body
+    - 2935
+    - 3025
+  label: 桑
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d43
+    span:
+    - body
+    - 3025
+    - 3288
+  label: 竹
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d44
+    span:
+    - body
+    - 3288
+    - 3562
+  label: 吳茱萸溫
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d45
+    span:
+    - body
+    - 3562
+    - 3737
+  label: 食茱萸溫
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d46
+    span:
+    - body
+    - 3737
+    - 3764
+  label: 檳榔
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d47
+    span:
+    - body
+    - 3764
+    - 3809
+  label: 梔子
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d48
+    span:
+    - body
+    - 3809
+    - 3958
+  label: 蕪荑平
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d49
+    span:
+    - body
+    - 3958
+    - 4022
+  label: 茗茶
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d50
+    span:
+    - body
+    - 4022
+    - 4236
+  label: 蜀椒秦椒溫
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d51
+    span:
+    - body
+    - 4236
+    - 4244
+  label: 蔓椒
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d52
+    span:
+    - body
+    - 4244
+    - 4384
+  label: 椿溫
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d53
+    span:
+    - body
+    - 4384
+    - 4412
+  label: 樗
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d54
+    span:
+    - body
+    - 4412
+    - 4442
+  label: 郁李仁
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d55
+    span:
+    - body
+    - 4442
+    - 4473
+  label: 胡椒
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d56
+    span:
+    - body
+    - 4473
+    - 4483
+  label: 橡實
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d57
+    span:
+    - body
+    - 4483
+    - 4558
+  label: 鼠李微寒
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d58
+    span:
+    - body
+    - 4558
+    - 4589
+  label: 枳椇
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d59
+    span:
+    - body
+    - 4589
+    - 4667
+  label: 棐榧子平
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d60
+    span:
+    - body
+    - 4667
+    - 4868
+  label: 藕寒
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d61
+    span:
+    - body
+    - 4868
+    - 5074
+  label: 蓮子寒
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d62
+    span:
+    - body
+    - 5074
+    - 5199
+  label: 橘溫
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d63
+    span:
+    - body
+    - 5199
+    - 5210
+  label: 柚
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d64
+    span:
+    - body
+    - 5210
+    - 5240
+  label: 橙溫
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d65
+    span:
+    - body
+    - 5240
+    - 5446
+  label: 干棗溫
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d66
+    span:
+    - body
+    - 5446
+    - 5463
+  label: 軟棗平
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d67
+    span:
+    - body
+    - 5463
+    - 5596
+  label: 蒲桃葡萄平
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d68
+    span:
+    - body
+    - 5596
+    - 5735
+  label: 栗子
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d69
+    span:
+    - body
+    - 5735
+    - 5832
+  label: 覆盆子平
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d70
+    span:
+    - body
+    - 5832
+    - 5934
+  label: 芰實菱實平
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d71
+    span:
+    - body
+    - 5934
+    - 6041
+  label: 雞頭子芡實寒
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d72
+    span:
+    - body
+    - 6041
+    - 6142
+  label: 梅實烏梅
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d73
+    span:
+    - body
+    - 6142
+    - 6305
+  label: 木瓜溫
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d74
+    span:
+    - body
+    - 6305
+    - 6384
+  label: 楂子平
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d75
+    span:
+    - body
+    - 6384
+    - 6545
+  label: 柿寒
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d76
+    span:
+    - body
+    - 6545
+    - 6676
+  label: 芋平
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d77
+    span:
+    - body
+    - 6676
+    - 6730
+  label: 𦽏茨烏芋荸薺冷
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d78
+    span:
+    - body
+    - 6730
+    - 6787
+  label: 茨菰慈姑
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d79
+    span:
+    - body
+    - 6787
+    - 6861
+  label: 枇杷溫
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d80
+    span:
+    - body
+    - 6861
+    - 6882
+  label: 荔枝微溫
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d81
+    span:
+    - body
+    - 6882
+    - 6946
+  label: 柑子乳柑子寒
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d82
+    span:
+    - body
+    - 6946
+    - 6962
+  label: 甘蔗
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d83
+    span:
+    - body
+    - 6962
+    - 7060
+  label: 石蜜乳糖寒
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d84
+    span:
+    - body
+    - 7060
+    - 7149
+  label: 沙糖寒
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d85
+    span:
+    - body
+    - 7149
+    - 7336
+  label: 桃人仁溫
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d86
+    span:
+    - body
+    - 7336
+    - 7419
+  label: 櫻桃熱
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d87
+    span:
+    - body
+    - 7419
+    - 7599
+  label: 杏熱
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d88
+    span:
+    - body
+    - 7599
+    - 7731
+  label: 石榴溫
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d89
+    span:
+    - body
+    - 7731
+    - 7953
+  label: 梨寒
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d90
+    span:
+    - body
+    - 7953
+    - 8000
+  label: 林檎溫
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d91
+    span:
+    - body
+    - 8000
+    - 8122
+  label: 李平
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d92
+    span:
+    - body
+    - 8122
+    - 8259
+  label: 羊楊梅溫
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d93
+    span:
+    - body
+    - 8259
+    - 8416
+  label: 胡桃平
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d94
+    span:
+    - body
+    - 8416
+    - 8459
+  label: 藤梨獼猴桃寒
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d95
+    span:
+    - body
+    - 8459
+    - 8489
+  label: 奈
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec008_jc_001-d2d96
+    span:
+    - body
+    - 8489
+    - 8550
+  label: 橄棪橄欖
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3.h1s1
+    span:
+    - body
+    - 0
+    - 9942
+  label: 卷中
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d2
+    span:
+    - body
+    - 2
+    - 65
+  label: 麝香
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d3
+    span:
+    - body
+    - 65
+    - 220
+  label: 熊
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d4
+    span:
+    - body
+    - 220
+    - 493
+  label: 牛
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d5
+    span:
+    - body
+    - 493
+    - 530
+  label: 牛乳寒
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d6
+    span:
+    - body
+    - 530
+    - 1205
+  label: 羊
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d7
+    span:
+    - body
+    - 1205
+    - 1290
+  label: 羊乳
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d8
+    span:
+    - body
+    - 1290
+    - 1325
+  label: 酥寒
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d9
+    span:
+    - body
+    - 1325
+    - 1345
+  label: 酪寒
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d10
+    span:
+    - body
+    - 1345
+    - 1366
+  label: 醍醐平
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d11
+    span:
+    - body
+    - 1366
+    - 1412
+  label: 乳腐
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d12
+    span:
+    - body
+    - 1412
+    - 1922
+  label: 馬
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d13
+    span:
+    - body
+    - 1922
+    - 2295
+  label: 鹿
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d14
+    span:
+    - body
+    - 2295
+    - 2444
+  label: 黃明膠白膠
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d15
+    span:
+    - body
+    - 2444
+    - 2598
+  label: 犀角
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d16
+    span:
+    - body
+    - 2598
+    - 2861
+  label: 犬狗
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d17
+    span:
+    - body
+    - 2861
+    - 2962
+  label: 麢羚羊
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d18
+    span:
+    - body
+    - 2962
+    - 3138
+  label: 虎
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d19
+    span:
+    - body
+    - 3138
+    - 3281
+  label: 兔
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d20
+    span:
+    - body
+    - 3281
+    - 3426
+  label: 貍
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d21
+    span:
+    - body
+    - 3426
+    - 3530
+  label: 麞獐
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d22
+    span:
+    - body
+    - 3530
+    - 3606
+  label: 豹
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d23
+    span:
+    - body
+    - 3606
+    - 3782
+  label: 豬豚
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d24
+    span:
+    - body
+    - 3782
+    - 3985
+  label: 麋
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d25
+    span:
+    - body
+    - 3985
+    - 4209
+  label: 驢
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d26
+    span:
+    - body
+    - 4209
+    - 4367
+  label: 狐
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d27
+    span:
+    - body
+    - 4367
+    - 4522
+  label: 獺
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d28
+    span:
+    - body
+    - 4522
+    - 4621
+  label: 猯
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d29
+    span:
+    - body
+    - 4621
+    - 4787
+  label: 野豬
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d30
+    span:
+    - body
+    - 4787
+    - 4853
+  label: 豺寒
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d31
+    span:
+    - body
+    - 4853
+    - 5538
+  label: 雞
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d32
+    span:
+    - body
+    - 5538
+    - 5587
+  label: 鵝
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d33
+    span:
+    - body
+    - 5587
+    - 5787
+  label: 野鴨鶩鴨
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d34
+    span:
+    - body
+    - 5787
+    - 5847
+  label: 鷓鴣
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d35
+    span:
+    - body
+    - 5847
+    - 5871
+  label: 雁
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d36
+    span:
+    - body
+    - 5871
+    - 5966
+  label: 雀
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d37
+    span:
+    - body
+    - 5966
+    - 6096
+  label: 山雞野雞雉
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d38
+    span:
+    - body
+    - 6096
+    - 6163
+  label: 鶉溫
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d39
+    span:
+    - body
+    - 6163
+    - 6187
+  label: 鴟
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d40
+    span:
+    - body
+    - 6187
+    - 6255
+  label: 鴝鵒肉八哥寒
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d41
+    span:
+    - body
+    - 6255
+    - 6330
+  label: 慈鴉
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d42
+    span:
+    - body
+    - 6330
+    - 6373
+  label: 鴛鴦
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d43
+    span:
+    - body
+    - 6373
+    - 6621
+  label: 蜜微溫
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d44
+    span:
+    - body
+    - 6621
+    - 6689
+  label: 牡蠣
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d45
+    span:
+    - body
+    - 6689
+    - 6850
+  label: 龜甲溫
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d46
+    span:
+    - body
+    - 6850
+    - 6881
+  label: 魁蛤寒
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d47
+    span:
+    - body
+    - 6881
+    - 7002
+  label: 鱧魚蠡魚
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d48
+    span:
+    - body
+    - 7002
+    - 7037
+  label: 鮎魚鮧魚鱯鮠魚
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d49
+    span:
+    - body
+    - 7037
+    - 7251
+  label: 鯽魚
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d50
+    span:
+    - body
+    - 7251
+    - 7317
+  label: 鱔魚黃鱔
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d51
+    span:
+    - body
+    - 7317
+    - 7566
+  label: 鯉魚
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d52
+    span:
+    - body
+    - 7566
+    - 7655
+  label: 鱘魚
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d53
+    span:
+    - body
+    - 7655
+    - 7840
+  label: 蝟
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d54
+    span:
+    - body
+    - 7840
+    - 7879
+  label: 鱉
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d55
+    span:
+    - body
+    - 7879
+    - 8029
+  label: 蟹
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d56
+    span:
+    - body
+    - 8029
+    - 8128
+  label: 烏賊魚
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d57
+    span:
+    - body
+    - 8128
+    - 8341
+  label: 鰻鱺魚
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d58
+    span:
+    - body
+    - 8341
+    - 8353
+  label: 鼉鮀魚
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d59
+    span:
+    - body
+    - 8353
+    - 8402
+  label: 黿微溫
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d60
+    span:
+    - body
+    - 8402
+    - 8465
+  label: 鮫魚平
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d61
+    span:
+    - body
+    - 8465
+    - 8590
+  label: 白魚
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d62
+    span:
+    - body
+    - 8590
+    - 8602
+  label: 鱖魚平
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d63
+    span:
+    - body
+    - 8602
+    - 8685
+  label: 青魚
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d64
+    span:
+    - body
+    - 8685
+    - 8705
+  label: 石首魚黃花魚
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d65
+    span:
+    - body
+    - 8705
+    - 8733
+  label: 嘉魚微溫
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d66
+    span:
+    - body
+    - 8733
+    - 8787
+  label: 鱸魚平
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d67
+    span:
+    - body
+    - 8787
+    - 8842
+  label: 鱟平
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d68
+    span:
+    - body
+    - 8842
+    - 8856
+  label: 時魚鰣魚平
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d69
+    span:
+    - body
+    - 8856
+    - 8877
+  label: 黃賴魚黃顙魚
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d70
+    span:
+    - body
+    - 8877
+    - 8893
+  label: 比目魚平
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d71
+    span:
+    - body
+    - 8893
+    - 8903
+  label: 鱭魚
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d72
+    span:
+    - body
+    - 8903
+    - 8982
+  label: 鯸鮧魚河豚
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d73
+    span:
+    - body
+    - 8982
+    - 9015
+  label: 鯮魚平
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d74
+    span:
+    - body
+    - 9015
+    - 9050
+  label: 黃魚鱣魚平
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d75
+    span:
+    - body
+    - 9050
+    - 9114
+  label: 魴魚
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d76
+    span:
+    - body
+    - 9114
+    - 9192
+  label: 牡鼠鼠
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d77
+    span:
+    - body
+    - 9192
+    - 9213
+  label: 蚌蚌蛤大寒
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d78
+    span:
+    - body
+    - 9213
+    - 9227
+  label: 車螯
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d79
+    span:
+    - body
+    - 9227
+    - 9353
+  label: 蚶溫
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d80
+    span:
+    - body
+    - 9353
+    - 9443
+  label: 蟶
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d81
+    span:
+    - body
+    - 9443
+    - 9591
+  label: 淡菜溫
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d82
+    span:
+    - body
+    - 9591
+    - 9655
+  label: 蝦平
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d83
+    span:
+    - body
+    - 9655
+    - 9772
+  label: 蚺蛇
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d84
+    span:
+    - body
+    - 9772
+    - 9806
+  label: 蛇蛻皮
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d85
+    span:
+    - body
+    - 9806
+    - 9837
+  label: 蝮蛇
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d86
+    span:
+    - body
+    - 9837
+    - 9855
+  label: 田螺大寒
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec008_jc_002-d3d87
+    span:
+    - body
+    - 9855
+    - 9942
+  label: 海月平
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4.h1s1
+    span:
+    - body
+    - 0
+    - 8650
+  label: 卷下
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d2
+    span:
+    - body
+    - 2
+    - 70
+  label: 胡麻
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d3
+    span:
+    - body
+    - 70
+    - 295
+  label: 白油麻
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d4
+    span:
+    - body
+    - 295
+    - 483
+  label: 麻蕡麻子微寒
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d5
+    span:
+    - body
+    - 483
+    - 560
+  label: 飴糖
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d6
+    span:
+    - body
+    - 560
+    - 875
+  label: 大豆平
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d7
+    span:
+    - body
+    - 875
+    - 887
+  label: 薏苡仁平
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d8
+    span:
+    - body
+    - 887
+    - 995
+  label: 赤小豆
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d9
+    span:
+    - body
+    - 995
+    - 1010
+  label: 青小豆寒
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d10
+    span:
+    - body
+    - 1010
+    - 1328
+  label: 酒
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d11
+    span:
+    - body
+    - 1328
+    - 1435
+  label: 粟米
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d12
+    span:
+    - body
+    - 1435
+    - 1525
+  label: 秫米
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d13
+    span:
+    - body
+    - 1525
+    - 1536
+  label: 穬麥
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d14
+    span:
+    - body
+    - 1536
+    - 1843
+  label: 粳米平
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d15
+    span:
+    - body
+    - 1843
+    - 1981
+  label: 青粱米
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d16
+    span:
+    - body
+    - 1981
+    - 2042
+  label: 白粱米
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d17
+    span:
+    - body
+    - 2042
+    - 2244
+  label: 黍米寒
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d18
+    span:
+    - body
+    - 2244
+    - 2322
+  label: 稷
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d19
+    span:
+    - body
+    - 2322
+    - 2436
+  label: 小麥平
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d20
+    span:
+    - body
+    - 2436
+    - 2499
+  label: 大麥
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d21
+    span:
+    - body
+    - 2499
+    - 2615
+  label: 曲
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d22
+    span:
+    - body
+    - 2615
+    - 2793
+  label: 蕎麥寒
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d23
+    span:
+    - body
+    - 2793
+    - 2882
+  label: 藊豆扁豆微寒
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d24
+    span:
+    - body
+    - 2882
+    - 2987
+  label: 豉
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d25
+    span:
+    - body
+    - 2987
+    - 3074
+  label: 綠豆綠豆平
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d26
+    span:
+    - body
+    - 3074
+    - 3116
+  label: 白豆
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d27
+    span:
+    - body
+    - 3116
+    - 3320
+  label: 醋酢酒
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d28
+    span:
+    - body
+    - 3320
+    - 3356
+  label: 糯米寒
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d29
+    span:
+    - body
+    - 3356
+    - 3438
+  label: 醬
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d30
+    span:
+    - body
+    - 3438
+    - 3757
+  label: 葵冬葵冷
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d31
+    span:
+    - body
+    - 3757
+    - 3863
+  label: 莧莧菜
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d32
+    span:
+    - body
+    - 3863
+    - 4149
+  label: 胡荽平
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d33
+    span:
+    - body
+    - 4149
+    - 4204
+  label: 邪蒿
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d34
+    span:
+    - body
+    - 4204
+    - 4234
+  label: 同蒿平
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d35
+    span:
+    - body
+    - 4234
+    - 4363
+  label: 羅勒
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d36
+    span:
+    - body
+    - 4363
+    - 4400
+  label: 石胡荽寒
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d37
+    span:
+    - body
+    - 4400
+    - 4538
+  label: 蔓菁蕪菁溫
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d38
+    span:
+    - body
+    - 4538
+    - 4794
+  label: 冬瓜寒
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d39
+    span:
+    - body
+    - 4794
+    - 4821
+  label: 濮瓜
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d40
+    span:
+    - body
+    - 4821
+    - 5121
+  label: 甜瓜寒
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d41
+    span:
+    - body
+    - 5121
+    - 5346
+  label: 胡瓜寒
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d42
+    span:
+    - body
+    - 5346
+    - 5452
+  label: 越瓜寒
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d43
+    span:
+    - body
+    - 5452
+    - 5527
+  label: 芥
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d44
+    span:
+    - body
+    - 5527
+    - 5573
+  label: 蘿蔔萊菔冷
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d45
+    span:
+    - body
+    - 5573
+    - 5701
+  label: 菘菜溫
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d46
+    span:
+    - body
+    - 5701
+    - 5795
+  label: 荏子
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d47
+    span:
+    - body
+    - 5795
+    - 5848
+  label: 龍葵
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d48
+    span:
+    - body
+    - 5848
+    - 5935
+  label: 苜蓿
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d49
+    span:
+    - body
+    - 5935
+    - 5972
+  label: 薺
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d50
+    span:
+    - body
+    - 5972
+    - 6036
+  label: 蕨寒
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d51
+    span:
+    - body
+    - 6036
+    - 6090
+  label: 翹搖小巢菜
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d52
+    span:
+    - body
+    - 6090
+    - 6110
+  label: 蓼子蓼實
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d53
+    span:
+    - body
+    - 6110
+    - 6279
+  label: 蔥溫
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d54
+    span:
+    - body
+    - 6279
+    - 6446
+  label: 韭
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d55
+    span:
+    - body
+    - 6446
+    - 6609
+  label: 薤
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d56
+    span:
+    - body
+    - 6609
+    - 6689
+  label: 荊芥假蘇溫
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d57
+    span:
+    - body
+    - 6689
+    - 6716
+  label: 菾菜
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d58
+    span:
+    - body
+    - 6716
+    - 6725
+  label: 紫蘇
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d59
+    span:
+    - body
+    - 6725
+    - 6803
+  label: 雞蘇水蘇
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d60
+    span:
+    - body
+    - 6803
+    - 6850
+  label: 香葇香薷溫
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d61
+    span:
+    - body
+    - 6850
+    - 6874
+  label: 薄荷平
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d62
+    span:
+    - body
+    - 6874
+    - 6920
+  label: 秦荻梨
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d63
+    span:
+    - body
+    - 6920
+    - 6984
+  label: 瓠子冷
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d64
+    span:
+    - body
+    - 6984
+    - 7122
+  label: 大蒜葫熱
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d65
+    span:
+    - body
+    - 7122
+    - 7164
+  label: 小蒜蒜
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d66
+    span:
+    - body
+    - 7164
+    - 7265
+  label: 胡蔥平
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d67
+    span:
+    - body
+    - 7265
+    - 7336
+  label: 蓴菜
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d68
+    span:
+    - body
+    - 7336
+    - 7427
+  label: 水芹寒
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d69
+    span:
+    - body
+    - 7427
+    - 7554
+  label: 馬齒莧
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d70
+    span:
+    - body
+    - 7554
+    - 7615
+  label: 落蘇茄子平
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d71
+    span:
+    - body
+    - 7615
+    - 7666
+  label: 蘩蔞
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d72
+    span:
+    - body
+    - 7666
+    - 7760
+  label: 雞腸草溫
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d73
+    span:
+    - body
+    - 7760
+    - 7900
+  label: 白苣寒
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d74
+    span:
+    - body
+    - 7900
+    - 7962
+  label: 落葵
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d75
+    span:
+    - body
+    - 7962
+    - 8072
+  label: 堇菜
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d76
+    span:
+    - body
+    - 8072
+    - 8107
+  label: 蕺菜魚腥草溫
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d77
+    span:
+    - body
+    - 8107
+    - 8131
+  label: 馬芹子
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d78
+    span:
+    - body
+    - 8131
+    - 8174
+  label: 蕓薹油菜
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d79
+    span:
+    - body
+    - 8174
+    - 8266
+  label: 雍菜
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d80
+    span:
+    - body
+    - 8266
+    - 8339
+  label: 菠薐菠菜
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d81
+    span:
+    - body
+    - 8339
+    - 8402
+  label: 苦蕒
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d82
+    span:
+    - body
+    - 8402
+    - 8477
+  label: 鹿角菜
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d83
+    span:
+    - body
+    - 8477
+    - 8525
+  label: 莙薘甜菜
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec008_jc_003-d4d84
+    span:
+    - body
+    - 8525
+    - 8650
+  label: 附余
+  type: section
+  level: 2
+hash: sha256:4d588ed4f55f579fac5e1194127426f0a2a3352c61c14af5bc0a7989e8d8406f
